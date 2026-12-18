@@ -1,110 +1,227 @@
-# \<p align="center">\<span style="color:#89CFF0; font-size:42px;">CAR RENTAL SYSTEM\</span>\</p>
+# CAR RENTAL SYSTEM
 
-\<p align="center">
-&#x20; \<strong>A Desktop Application for Car Rental Management\</strong>
-\</p>
+<p align="center">
+  <strong>A Desktop-Based Vehicle Rental Management Application</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-DESKTOP_APPLICATION-89CFF0?style=flat-square&labelColor=111827" alt="Desktop Application" />
+  <img src="https://img.shields.io/badge/PLATFORM-WINDOWS-89CFF0?style=flat-square&labelColor=111827" alt="Windows" />
+  <img src="https://img.shields.io/badge/STATUS-COMPILED_RELEASE-89CFF0?style=flat-square&labelColor=111827" alt="Compiled Release" />
+</p>
+
+---
+
+## TABLE OF CONTENTS
+
+- [About the Project](#about-the-project)
+- [Project Overview](#project-overview)
+- [Features](#features)
+- [Application Workflow](#application-workflow)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Running the Application](#running-the-application)
+- [System Requirements](#system-requirements)
+- [Technical Information](#technical-information)
+- [Future Improvements](#future-improvements)
+- [Project Information](#project-information)
 
 ---
 
 ## ABOUT THE PROJECT
 
-The **Car Rental System** is a desktop-based application developed to support the management of car rental operations.
+The **Car Rental System** is a desktop-based software application developed to provide a digital platform for car rental operations.
 
-The project demonstrates the use of software applications to organize and simplify rental-related activities through a dedicated graphical interface.
+The project explores the application of software development in the vehicle rental industry, demonstrating how a dedicated desktop application can be used to support rental-related activities and improve the organization of business processes.
 
-Designed as a standalone application, it provides a digital platform for interacting with the car rental system and managing its operations.
+Rather than relying entirely on manual record-keeping, a computerized rental management solution provides a foundation for handling information through a structured application interface.
 
-## HOW IT WORKS
+The project is distributed as a Windows executable, making it possible to launch the application directly without manually configuring a development environment.
 
-The application is built around two main functions:
+## PROJECT OVERVIEW
 
-\<table> \<tr> \<td width="50%" valign="top">
+The application is intended to serve as a centralized interface for interacting with a car rental management system.
 
-### \<img src="[https://img.icons8.com/fluency/48/user.png](https://img.icons8.com/fluency/48/user.png)" width="22" /> 01 / USER ACCESS
+Its overall purpose is to demonstrate how desktop software can support the organization of vehicle rental operations.
 
-Users access the application through its login interface using the credentials provided for the demonstration.
+**Project objectives:**
 
-\</td>
-\<td width="50%" valign="top">
+- Demonstrate the use of desktop applications in business management.
+- Provide a graphical interface for interacting with a rental system.
+- Explore the digitization of vehicle rental activities.
+- Reduce reliance on purely manual business processes.
+- Demonstrate the deployment of a compiled Windows application.
 
-### \<img src="[https://img.icons8.com/fluency/48/car.png](https://img.icons8.com/fluency/48/car.png)" width="22" /> 02 / RENTAL MANAGEMENT
+## FEATURES
 
-The application provides a dedicated interface for carrying out car rental-related operations.
+The project is distributed with an executable application and sample login information.
 
-\</td>
-\</tr>
-\</table>
+The following describes the available project components without assuming unverified functionality.
 
-\<p align="center">
-&#x20; \<strong style="color:#89CFF0;">ACCESS → INTERACT → MANAGE\</strong>
-\</p>
+| FEATURE | DESCRIPTION |
+|:---|:---|
+| Desktop Application | Standalone Windows application. |
+| Graphical Interface | Provides a visual environment for interacting with the system. |
+| Application Login | Includes sample login information for demonstration access. |
+| Executable Distribution | Application can be launched through its compiled `.exe` file. |
+| Rental Management | Provides the application environment for car rental operations. |
 
-## PROJECT DOCUMENTATION
+## APPLICATION WORKFLOW
 
-\<details> \<summary>\<strong>01 / APPLICATION OVERVIEW\</strong>\</summary>
+The application can be understood through the following general workflow:
 
-The Car Rental System is packaged as a standalone Windows executable, allowing the application to be launched without manually running its source code.
+<p align="center">
+  <img src="https://img.icons8.com/fluency/48/login-rounded-right.png" width="42" alt="Login" />
+  &nbsp;&nbsp; → &nbsp;&nbsp;
+  <img src="https://img.icons8.com/fluency/48/dashboard.png" width="42" alt="Application" />
+  &nbsp;&nbsp; → &nbsp;&nbsp;
+  <img src="https://img.icons8.com/fluency/48/car.png" width="42" alt="Car Rental" />
+</p>
 
-\</details>
+| STAGE | DESCRIPTION |
+|:---|:---|
+| 01 — Access | Launch the application and access the login interface. |
+| 02 — Authentication | Enter the available demonstration credentials. |
+| 03 — Application Interface | Access the system's available functionality. |
+| 04 — Rental Operations | Interact with the car rental management features. |
 
-\<details>
-\<summary>\<strong>02 / APPLICATION ACCESS\</strong>\</summary>
+## PROJECT STRUCTURE
 
-The repository includes a sample login credentials file for accessing the application during demonstration.
+The repository currently distributes the compiled application rather than its development source code.
 
-\</details>
+```text
+Car-Rental-System/
+│
+├── CarRental System.exe
+│
+├── Sample Login Credentials
+│
+└── README.md
+```
 
-\<details>
-\<summary>\<strong>03 / APPLICATION DISTRIBUTION\</strong>\</summary>
+*The directory above is a simplified overview. The actual repository may contain additional supporting files.*
 
-The project is distributed through a Windows executable:
+## GETTING STARTED
 
-- `CarRental System.exe`
+### 1. Clone the Repository
 
-\</details>
+Make sure Git is installed on your computer.
 
-## KEY CONCEPTS
+Open a terminal or Command Prompt and execute:
 
-- Desktop Application Development
-- Graphical User Interfaces
-- Car Rental Management
-- Software-Based Business Operations
-- User Authentication
-- Application Deployment
+```bash
+git clone https://github.com/Munaxxe/Car-Rental-System.git
+```
 
-## TECH STACK
+### 2. Navigate to the Project Directory
 
-The repository currently provides a compiled executable rather than the underlying source code. The exact programming language, frameworks, and database technologies have therefore not been confirmed.
+```bash
+cd Car-Rental-System
+```
 
-| CATEGORY         | DETAILS                        |
-| :--------------- | :----------------------------- |
-| Application Type | Desktop Application            |
-| Distribution     | Windows Executable (`.exe`)    |
-| Interface        | Graphical User Interface       |
-| Source Code      | Not included in the repository |
+### 3. Locate the Application
 
-## PROJECT DETAILS
+Find the executable file:
 
-| CATEGORY  | DETAILS                      |
-| :-------- | :--------------------------- |
-| Project   | Car Rental System            |
-| Type      | Desktop Software Application |
-| Domain    | Car Rental Management        |
-| Platform  | Windows                      |
-| Developer | Munashe Walter Jojo          |
-| Brand     | Munaxxe                      |
+```text
+CarRental System.exe
+```
+
+You can also download the repository directly using GitHub's **Code → Download ZIP** option.
+
+## RUNNING THE APPLICATION
+
+Since the project is distributed as a compiled Windows executable, no manual source-code compilation is required to launch the provided application.
+
+Follow these steps:
+
+1. Clone or download the repository.
+2. Extract the downloaded ZIP file if necessary.
+3. Open the project directory.
+4. Locate `CarRental System.exe`.
+5. Double-click the executable to launch the application.
+6. Use the sample login information provided in the repository, where applicable.
+
+<details>
+<summary><strong>APPLICATION ACCESS / LOGIN INFORMATION</strong></summary>
+
+The repository includes a sample login credentials file for demonstration purposes.
+
+Refer to that file for the available username and password.
+
+For security, do not use demonstration credentials as production account credentials.
+
+</details>
+
+## SYSTEM REQUIREMENTS
+
+| REQUIREMENT | SPECIFICATION |
+|:---|:---|
+| Operating System | Windows |
+| Application Format | `.exe` |
+| Storage | Sufficient space for the application and supporting files |
+| Permissions | Permission to execute downloaded applications |
+| Internet | Required for cloning or downloading the repository |
+
+## TECHNICAL INFORMATION
+
+The current public distribution contains the compiled application. The original source code and build configuration are not included in the available project files.
+
+| CATEGORY | DETAILS |
+|:---|:---|
+| Application Type | Desktop Software |
+| Industry | Vehicle Rental |
+| Deployment | Compiled Windows Executable |
+| Main Application | `CarRental System.exe` |
+| Source Code | Not included in current distribution |
+| Developer | Munashe Walter Jojo |
+| Project Brand | Munaxxe |
+
+## FUTURE IMPROVEMENTS
+
+Potential areas for further development include:
+
+- Vehicle inventory and availability management.
+- Customer registration and management.
+- Rental booking and return processing.
+- Automated rental cost calculations.
+- Rental history and transaction records.
+- Reporting and management dashboards.
+- Improved data storage and backup capabilities.
+
+*These are possible extensions, not claims about features already implemented.*
+
+## PROJECT INFORMATION
+
+| CATEGORY | DETAILS |
+|:---|:---|
+| Project Name | Car Rental System |
+| Project Category | Software Development |
+| Application Type | Desktop Application |
+| Platform | Windows |
+| Industry | Car Rental Management |
+| Developer | Munashe Walter Jojo |
+| Brand | Munaxxe |
 
 ## EXPLORE THE PROJECT
 
-\<p align="center">   \<a href="[https://github.com/Munaxxe/Car-Rental-System](https://github.com/Munaxxe/Car-Rental-System)">     \<img src="[https://img.shields.io/badge/VIEW_SOURCE_CODE-89CFF0?style=for-the-badge&labelColor=111827](https://img.shields.io/badge/VIEW_SOURCE_CODE-89CFF0?style=for-the-badge\&labelColor=111827)" alt="View Repository" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/Munaxxe/Car-Rental-System">
+    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-89CFF0?style=for-the-badge&labelColor=111827" alt="View Repository" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Munaxxe/Car-Rental-System/archive/refs/heads/main.zip">
+    <img src="https://img.shields.io/badge/DOWNLOAD_PROJECT-89CFF0?style=for-the-badge&labelColor=111827" alt="Download Project" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=89CFF0&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=89CFF0\&height=3\&section=footer)" width="100%" />
-&#x20; \<br/>\<br/>
-&#x20; \<strong>MUNASHE WALTER JOJO\</strong>
-&#x20; \<br/>
-&#x20; \<sub>© 2026 MUNAXXE · ALL RIGHTS RESERVED\</sub>
-&#x20; \<br/>\<br/>
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=89CFF0&height=3&section=footer" width="100%" />
+  <br/><br/>
+  <strong>MUNASHE WALTER JOJO</strong>
+  <br/>
+  <sub>© 2026 MUNAXXE · ALL RIGHTS RESERVED</sub>
+  <br/><br/>
+</p>
